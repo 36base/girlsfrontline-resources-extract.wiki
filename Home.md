@@ -1,4 +1,3 @@
-#Introduction
 girlsfrontline-resources-extract 위키에 오신것을 환영합니다!
 
 본 위키에서는 아래의 항목들을 다룰 예정입니다.
