@@ -31,7 +31,7 @@ Android 4.4 (KitKat) 을 사용하는 NoxPlayer 기준이므로 사용하시는 
         --------|----
         _(번호) | 스킨 번호
         _he | 검열됨
-        _jpvoice | 일본어 음성 데이터
+        ~~_jpvoice~~ | ~~일본어 음성 데이터~~
 
 - `live2d_(이름).ab`
     - 전술인형, 전술요정, 배경의 Live2D 데이터가 저장되어있습니다.
@@ -89,3 +89,6 @@ Android 4.4 (KitKat) 을 사용하는 NoxPlayer 기준이므로 사용하시는 
         effect | ~~총구 화염 이펙트로 추정~~
         notebook | 카페 기록장 리소스
         ui | UI 리소스(버튼, 스킬아이콘 등등)
+
+- `(이름).acb.bytes`
+    - 원래 bgm이나 일본어 음성 파일 AssetBundle에 있던 파일이 업데이트 후 밖으로 나오게 되었습니다. 
