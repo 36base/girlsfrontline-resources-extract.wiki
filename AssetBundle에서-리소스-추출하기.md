@@ -1,4 +1,6 @@
-# 시작하기
+# AssetBundle애서 리소스 추출하기
+
+## 시작하기
 
 AssetBundle에서 리소스를 추출하는 프로그램은 여러가지가 있지만 우리는 [AssetStudio](https://github.com/Perfare/AssetStudio)를 사용할 예정입니다. 기존에는 UABE를 많이 사용했는데, 얼마전에 AssetStudio가 가지고 있던 단점이 해결되어서 이걸 쓰는게 더 낫습니다.
 
@@ -25,7 +27,7 @@ AssetBundle에서 리소스를 추출하는 프로그램은 여러가지가 있�
 
 양이 많은 경우 시간이 상당히 걸립니다. 좌하단에 로딩바가 나옵니다.
 
-# 알아두면 좋은 내용
+## 알아두면 좋은 내용
 ![2-6](https://raw.githubusercontent.com/wiki/36base/girlsfrontline-resources-extract/image/2/6.png)
 - `Show Type` 메뉴에서 보고싶은 종류의 리소스만 골라서 볼 수 있습니다.
 

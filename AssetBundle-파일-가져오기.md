@@ -1,7 +1,11 @@
-# AssetBundle 이란?
+# AssetBundle 파일 가져오기
+
+## AssetBundle이 무엇인가
+
 유니티에서 사용하는 에셋들을 묶어놓은 파일을 말합니다. 소녀전선에서는 `*.ab` 확장자를 사용합니다.
 
-# 기기에서 가져오기
+## 기기에서 가져오기
+
 Android 4.4 (KitKat) 을 사용하는 NoxPlayer 기준이므로 사용하시는 환경에 따라 차이가 있을 수 있습니다. PC에서 작업을 해야하기 때문에 가능하면 에뮬레이터를 사용하는 것을 추천합니다.
 
 1. 소녀전선의 모든 데이터를 다운로드 한 후 아래 경로에 `ES 파일 탐색기`를 이용해 가줍니다.
@@ -15,7 +19,8 @@ Android 4.4 (KitKat) 을 사용하는 NoxPlayer 기준이므로 사용하시는 
         > /data/data/kr.twxy.and.snqx/files/Android/*.ab
 2. 파일을 PC로 붙여넣습니다. NoxPlayer의 경우 `/mnt/shared/Other` 에 붙여넣고, PC의 `Nox_share`폴더에서 찾으면 됩니다.
 
-# AssetBundle 파일 분류
+## AssetBundle 파일 분류
+
 리소스의 종류별로 AssetBundle(*.ab)파일이 분류되어 있습니다. 리소스 추출을 할 때 유용하게 사용하기 위해 작성합니다. 글자 순서대로 작성되어있습니다.
 
 > 누락되거나 설명이 잘못된 파일이 있을 수 있습니다. 제보는 언제나 환영합니다.
