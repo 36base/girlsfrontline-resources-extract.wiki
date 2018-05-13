@@ -6,29 +6,29 @@ AssetBundle에서 리소스를 추출하는 프로그램은 여러가지가 있�
 
 먼저 [이 링크](https://ci.appveyor.com/project/Perfare/assetstudio/branch/master/artifacts)에 가서 자신의 운영체제에 맞는 앱을 받습니다. 그 후 적당한 곳에 압축을 풀어주세요.
 
-![2-1](https://raw.githubusercontent.com/wiki/36base/girlsfrontline-resources-extract/image/2/1.png)
+![2-1](image/2/1.png)
 
 압축을 풀면 이런 파일들이 나타납니다. 맨 위에 있는 AssetStudio를 실행해줍니다.
 
-![2-2](https://raw.githubusercontent.com/wiki/36base/girlsfrontline-resources-extract/image/2/2.png)
+![2-2](image/2/2.png)
 
 프로그램을 시작하면 이런 화면이 나타납니다. 오른쪽에 있는 `File-Load file`을 눌러주세요.
 
-![2-3](https://raw.githubusercontent.com/wiki/36base/girlsfrontline-resources-extract/image/2/3.png)
+![2-3](image/2/3.png)
 
 여기서 본인이 필요한 AssetBundle 파일을 찾아서 선택하시면 됩니다. 
 > 참조 : [AssetBundle 파일 분류](/AssetBundle-파일-가져오기#assetbundle-파일-분류)
 
-![2-4](https://raw.githubusercontent.com/wiki/36base/girlsfrontline-resources-extract/image/2/4.png)
+![2-4](image/2/4.png)
 
 추출하고 싶은 리소스들을 선택한 후 `Export-Selected assets`를 누르고 파일이 추출될 폴더를 선택합니다.
 
-![2-5](https://raw.githubusercontent.com/wiki/36base/girlsfrontline-resources-extract/image/2/5.png)
+![2-5](image/2/5.png)
 
 양이 많은 경우 시간이 상당히 걸립니다. 좌하단에 로딩바가 나옵니다.
 
 ## 알아두면 좋은 내용
-![2-6](https://raw.githubusercontent.com/wiki/36base/girlsfrontline-resources-extract/image/2/6.png)
+![2-6](image/2/6.png)
 - `Show Type` 메뉴에서 보고싶은 종류의 리소스만 골라서 볼 수 있습니다.
 
     이름 | 설명
@@ -38,7 +38,7 @@ AssetBundle에서 리소스를 추출하는 프로그램은 여러가지가 있�
     Sprite | 스프라이트. 스프라이트별로 잘려진 UI 리소스 추출이 가능
     기타 등등 | 이정도만 알아도 소전에 들어가는건 다 추출가능
 
-![2-7](https://raw.githubusercontent.com/wiki/36base/girlsfrontline-resources-extract/image/2/7.png)
+![2-7](image/2/7.png)
 - 옵션이 여러가지 있습니다.
 
     옵션 이름|설명
