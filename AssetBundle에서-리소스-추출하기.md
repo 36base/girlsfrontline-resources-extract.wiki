@@ -1,4 +1,4 @@
-# AssetBundle애서 리소스 추출하기
+# AssetBundle에서 리소스 추출하기
 
 ## 시작하기
 
