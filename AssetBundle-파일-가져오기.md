@@ -2,7 +2,7 @@
 
 ## AssetBundle이 무엇인가
 
-유니티에서 사용하는 에셋들을 묶어놓은 파일을 말합니다. 소녀전선에서는 `*.ab` 확장자를 사용합니다.
+유니티에서 사용하는 에셋(즉 리소스)들을 묶어놓은 파일을 말합니다. 소녀전선에서는 `*.ab` 확장자를 사용합니다.
 
 ## 기기에서 PC로 가져오기
 
@@ -15,8 +15,11 @@ Android 4.4 (KitKat) 을 사용하는 NoxPlayer 기준이므로 사용하시는 
     - 중국 비리비리 서버
         > (내부 저장소)/Android/data/com.digitalsky.girlsfrontline.cn.bili/files/Android/*.ab
 
-    - 한국 서버 **(루트 권한 필요)**
-        > /data/data/kr.twxy.and.snqx/files/Android/*.ab
+    - ~~한국 서버 **(루트 권한 필요)**~~
+        > ~~/data/data/kr.twxy.and.snqx/files/Android/*.ab~~ 변경되었습니다.
+
+    - 중국 비리비리 서버
+        > (내부 저장소)/Android/data/kr.twxy.and.snqx/files/Android/*.ab
 2. 파일을 PC로 붙여넣습니다. NoxPlayer의 경우 `/mnt/shared/Other` 에 붙여넣고, PC의 `Nox_share`폴더에서 찾으면 됩니다.
 
 ## AssetBundle 파일 분류
@@ -32,12 +35,13 @@ Android 4.4 (KitKat) 을 사용하는 NoxPlayer 기준이므로 사용하시는 
 
 - `charactor_(이름).ab`
     - 전술인형, 철혈 및 정규군, NPC 등의 일러스트와 SD 이미지와 데이터 등이 있습니다.
-    - 리소스의 종류에 따라서 이름 뒤에 부가설명이 붙기도 합니다.
+    - 리소스의 종류에 따라서 이름 뒤에 부가설명이 붙기도 합니다. 업데이트 이후로 spine2d 데이터와 일러스트가 분리되어있는 경우가 생겼습니다.
 
         부가설명 | 설명
         --------|----
         _(번호) | 스킨 번호
         _he | 검열됨
+        _spine | spine2d (인형 SD) 데이터
         ~~_jpvoice~~ | ~~일본어 음성 데이터~~
 
 - `live2d_(이름).ab`
@@ -98,4 +102,4 @@ Android 4.4 (KitKat) 을 사용하는 NoxPlayer 기준이므로 사용하시는 
         ui | UI 리소스(버튼, 스킬아이콘 등등)
 
 - `(이름).acb.bytes`
-    - 원래 bgm이나 일본어 음성 AssetBundle에 있던 파일이 2.012 업데이트 후 밖으로 나오게 되었습니다. 
+    - 원래 bgm이나 일본어 음성 AssetBundle에 있던 파일이 2.012 업데이트 후 밖으로 나오게 되었습니다. `*.acb.bytes` 파일도 추출기 2.0 이상에서는 wav로의 해독을 지원합니다.
