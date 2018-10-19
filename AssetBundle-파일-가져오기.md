@@ -15,8 +15,8 @@ Android 4.4 (KitKat) 을 사용하는 NoxPlayer 기준이므로 사용하시는 
     - 중국 비리비리 서버
         > (내부 저장소)/Android/data/com.digitalsky.girlsfrontline.cn.bili/files/Android/*.ab
 
-    - ~~한국 서버 **(루트 권한 필요)**~~
-        > ~~/data/data/kr.twxy.and.snqx/files/Android/*.ab~~ 변경되었습니다.
+    - 한국 서버
+        > (내부 저장소)/Android/data/kr.twxy.and.snqx/files/Android/*.ab
 
     - 중국 비리비리 서버
         > (내부 저장소)/Android/data/kr.twxy.and.snqx/files/Android/*.ab
